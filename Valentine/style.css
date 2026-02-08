@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 360px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.photos {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.photos img {
+  width: 50%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.buttons {
+  position: relative;
+  height: 70px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0px;
+  
+}
+
+button {
+  padding: 12px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+  
+}
+
+#noBtn {
+  background: #ff4d6d;
+  color: white;
+  transition: transform 0.15s ease;
+  padding: 12px 18px;;
+}
+
+#message {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  color: #ff4d6d;
+  font-weight: bold;
+}
+
